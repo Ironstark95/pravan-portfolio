@@ -4,16 +4,31 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+    <meta
+      name="description"
+      content="Pravan Hangsraj - Full Stack Developer. Portfolio, experience and projects."
+    />
+    <title>Pravan Hangsraj | Full Stack Developer</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
   </head>
   <body>
+    <!-- PARALLAX BACKGROUND (decorative) -->
+    <div class="parallax-bg" aria-hidden="true">
+      <div class="layer layer-dots" data-speed="0.08"></div>
+      <div class="layer shape blob blob-1" data-speed="0.18"></div>
+      <div class="layer shape blob blob-2" data-speed="0.30"></div>
+      <div class="layer shape blob blob-3" data-speed="0.22"></div>
+      <div class="layer shape ring ring-1" data-speed="0.38"></div>
+      <div class="layer shape ring ring-2" data-speed="0.26"></div>
+    </div>
+
     <nav id="desktop-nav">
       <div class="logo">PRAVAN HANGSRAJ</div>
       <div>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -23,19 +38,28 @@
     <nav id="hamburger-nav">
       <div class="logo">Pravan Hangsraj</div>
       <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
+        <button
+          class="hamburger-icon"
+          type="button"
+          aria-label="Menu"
+          aria-expanded="false"
+          onclick="toggleMenu()"
+        >
           <span></span>
           <span></span>
           <span></span>
-        </div>
-        <div class="menu-links">
+        </button>
+        <ul class="menu-links">
           <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
           <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
           <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
           <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
+        </ul>
       </div>
     </nav>
+
+    <!-- PROFILE -->
     <section id="profile">
       <div class="section__pic-container">
         <img src="./assets/profile.PNG" alt="Pravan Hangsraj profile picture" />
@@ -43,34 +67,40 @@
       <div class="section__text">
         <p class="section__text__p1">Hello, I'm</p>
         <h1 class="title">Pravan Hangsraj</h1>
-        <p class="section__text__p2">Frontend Developer</p>
+        <p class="section__text__p2">Full Stack Developer</p>
         <div class="btn-container">
-          <button
+          <a
             class="btn btn-color-2"
-            onclick="window.open('./assets/Pravan Resume.pdf')"
+            href="./assets/Pravan%20Resume.pdf"
+            target="_blank"
+            rel="noopener"
+            >Download CV</a
           >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
-          </button>
+          <a class="btn btn-color-1" href="#contact">Contact Info</a>
         </div>
         <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://linkedin.com/'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/'"
-          />
+          <!-- TODO: replace the GitHub URL with your own profile -->
+          <a
+            href="https://www.linkedin.com/in/pravan-hangsraj"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn profile"
+          >
+            <img src="./assets/linkedinx.png" alt="" class="icon" />
+          </a>
+          <a
+            href="https://github.com/"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub profile"
+          >
+            <img src="./assets/githubx.png" alt="" class="icon" />
+          </a>
         </div>
       </div>
     </section>
+
+    <!-- ABOUT -->
     <section id="about">
       <p class="section__text__p1">Get To Know More</p>
       <h1 class="title">About Me</h1>
@@ -78,120 +108,81 @@
         <div class="section__pic-container">
           <img
             src="./assets/about.jpeg"
-            alt="Profile picture"
+            alt="Pravan Hangsraj"
             class="about-pic"
           />
         </div>
         <div class="about-details-container">
           <div class="about-containers">
             <div class="details-container">
-              <img
-                src="./assets/quality.png"
-                alt="Experience icon"
-                class="icon"
-              />
+              <img src="./assets/quality.png" alt="" class="icon" />
               <h3>Experience</h3>
-              <p>3+ years <br />Frontend Development</p>
+              <p>2+ years <br />Full Stack Development</p>
             </div>
             <div class="details-container">
-              <img
-                src="./assets/educationx.png"
-                alt="Education icon"
-                class="icon"
-              />
+              <img src="./assets/educationx.png" alt="" class="icon" />
               <h3>Education</h3>
-              <p>Bsc(Hons) Computer Science<br />Msc Software Engineer</p>
+              <p>Software Engineer</p>
             </div>
           </div>
           <div class="text-container">
             <p>
-                As a frontend developer, I am a creative and detail-oriented professional who specializes in designing and building the user interfaces of websites and web applications. 
-                My primary focus is on creating visually appealing and user-friendly experiences that engage and delight users. 
-                I am proficient in HTML, CSS, and JavaScript, and I stay up-to-date with the latest trends and technologies in web development to ensure my projects are both aesthetically pleasing and highly functional.
+              As a Full Stack Developer, I am a creative and detail-oriented
+              professional passionate about building modern, scalable, and
+              user-friendly applications. I have experience in frontend and
+              backend development, working with technologies such as C#,
+              ASP.NET Core, Vue.js, JavaScript, Python, Java, Kotlin, SQL, and
+              AI. I enjoy solving problems, exploring emerging technologies, and
+              transforming ideas into practical software solutions.
             </p>
           </div>
         </div>
       </div>
-      <img
-        src="./assets/arrowx.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
+      <a href="#skills" class="arrow" aria-label="Go to skills">
+        <img src="./assets/arrowx.png" alt="" class="icon" />
+      </a>
     </section>
-    <section id="experience">
+
+    <!-- SKILLS -->
+    <section id="skills">
       <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Experience</h1>
+      <h1 class="title">Skills</h1>
       <div class="experience-details-container">
         <div class="about-containers">
           <div class="details-container">
             <h2 class="experience-sub-title">Frontend Development</h2>
             <div class="article-container">
               <article>
-                <img
-                  src="./assets/tick.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Experienced</p>
-                </div>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>HTML</h3><p>Experienced</p></div>
               </article>
               <article>
-                <img
-                  src="./assets/tick.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS</h3>
-                  <p>Experienced</p>
-                </div>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>CSS</h3><p>Experienced</p></div>
               </article>
               <article>
-                <img
-                  src="./assets/tick.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>SASS</h3>
-                  <p>Intermediate</p>
-                </div>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>SASS</h3><p>Intermediate</p></div>
               </article>
               <article>
-                <img
-                  src="./assets/tick.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>JavaScript</h3>
-                  <p>Basic</p>
-                </div>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>JavaScript</h3><p>Basic</p></div>
               </article>
               <article>
-                <img
-                  src="./assets/tick.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>TypeScript</h3>
-                  <p>Basic</p>
-                </div>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>TypeScript</h3><p>Basic</p></div>
               </article>
               <article>
-                <img
-                  src="./assets/tick.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Material UI</h3>
-                  <p>Intermediate</p>
-                </div>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>WPF</h3><p>Intermediate</p></div>
+              </article>
+              <article>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>VUE JS</h3><p>Intermediate</p></div>
+              </article>
+              <article>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>React</h3><p>Intermediate</p></div>
               </article>
             </div>
           </div>
@@ -199,146 +190,236 @@
             <h2 class="experience-sub-title">Backend Development</h2>
             <div class="article-container">
               <article>
-                <img
-                  src="./assets/tick.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>PostgreSQL</h3>
-                  <p>Basic</p>
-                </div>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>PostgreSQL</h3><p>Basic</p></div>
               </article>
               <article>
-                <img
-                  src="./assets/tick.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Node JS</h3>
-                  <p>Intermediate</p>
-                </div>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>Node JS</h3><p>Intermediate</p></div>
               </article>
               <article>
-                <img
-                  src="./assets/tick.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Express JS</h3>
-                  <p>Intermediate</p>
-                </div>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>Express JS</h3><p>Intermediate</p></div>
               </article>
               <article>
-                <img
-                  src="./assets/tick.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediate</p>
-                </div>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>Git</h3><p>Intermediate</p></div>
+              </article>
+              <article>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>Python</h3><p>Intermediate</p></div>
+              </article>
+              <article>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>C#</h3><p>Intermediate</p></div>
+              </article>
+              <article>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>.NET</h3><p>Intermediate</p></div>
+              </article>
+              <article>
+                <img src="./assets/tick.png" alt="" class="icon" />
+                <div><h3>Java</h3><p>Intermediate</p></div>
               </article>
             </div>
           </div>
         </div>
       </div>
-      <img
-        src="./assets/arrowx.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
+      <a href="#experience" class="arrow" aria-label="Go to experience">
+        <img src="./assets/arrowx.png" alt="" class="icon" />
+      </a>
     </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section id="experience">
+      <p class="section__text__p1">Where I've Worked</p>
+      <h1 class="title">Work Experience</h1>
+
+      <div class="timeline">
+        <!-- TODO: replace every placeholder below with your real details.
+             Copy one <article class="timeline-item"> block per company. Newest first. -->
+        <article class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h2 class="timeline-company">Company Name</h2>
+                <p class="timeline-role">Full Stack Developer</p>
+              </div>
+              <span class="timeline-date">Month YYYY - Present</span>
+            </div>
+            <p class="timeline-summary">
+              One or two lines about what you built or owned here, ideally with
+              a measurable result.
+            </p>
+            <h3 class="timeline-skills-title">Skills acquired</h3>
+            <ul class="chips">
+              <li>C#</li>
+              <li>ASP.NET Core</li>
+              <li>Vue.js</li>
+              <li>SQL</li>
+              <li>REST APIs</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h2 class="timeline-company">Previous Company</h2>
+                <p class="timeline-role">Software Developer</p>
+              </div>
+              <span class="timeline-date">Month YYYY - Month YYYY</span>
+            </div>
+            <p class="timeline-summary">
+              One or two lines about your responsibilities and what you
+              delivered.
+            </p>
+            <h3 class="timeline-skills-title">Skills acquired</h3>
+            <ul class="chips">
+              <li>Java</li>
+              <li>Python</li>
+              <li>Git</li>
+              <li>Teamwork</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <a href="#projects" class="arrow" aria-label="Go to projects">
+        <img src="./assets/arrowx.png" alt="" class="icon" />
+      </a>
+    </section>
+
+    <!-- PROJECTS -->
     <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
+      <p class="section__text__p1">Selected Work</p>
       <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-1.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project One</h2>
-            <div class="btn-container">
-              <button
+      <p class="section__intro">
+        A few things I've designed and built, from idea to deployment.
+      </p>
+
+      <div class="projects-grid">
+        <!-- TODO: replace name, description, tags and links for each project.
+             Delete the Live Demo link if a project has no demo. -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="./assets/project-1.png" alt="Screenshot of Project One" />
+          </div>
+          <div class="project-body">
+            <h2 class="project-name">Project One</h2>
+            <p class="project-desc">
+              A short description of the problem it solves and what you
+              contributed.
+            </p>
+            <ul class="chips">
+              <li>Vue.js</li>
+              <li>ASP.NET Core</li>
+              <li>SQL</li>
+            </ul>
+            <div class="project-links">
+              <a
                 class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
               >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
+              <a
+                class="btn btn-color-1 project-btn"
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener"
+                >Live Demo</a
               >
-                Live Demo
-              </button>
             </div>
           </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-2.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Two</h2>
-            <div class="btn-container">
-              <button
+        </article>
+
+        <article class="project-card">
+          <div class="project-media">
+            <img src="./assets/project-2.png" alt="Screenshot of Project Two" />
+          </div>
+          <div class="project-body">
+            <h2 class="project-name">Project Two</h2>
+            <p class="project-desc">
+              A short description of the problem it solves and what you
+              contributed.
+            </p>
+            <ul class="chips">
+              <li>React</li>
+              <li>Node.js</li>
+              <li>PostgreSQL</li>
+            </ul>
+            <div class="project-links">
+              <a
                 class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
               >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
+              <a
+                class="btn btn-color-1 project-btn"
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener"
+                >Live Demo</a
               >
-                Live Demo
-              </button>
             </div>
           </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-3.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project Three</h2>
-            <div class="btn-container">
-              <button
+        </article>
+
+        <article class="project-card">
+          <div class="project-media">
+            <img
+              src="./assets/project-3.png"
+              alt="Screenshot of Project Three"
+            />
+          </div>
+          <div class="project-body">
+            <h2 class="project-name">Project Three</h2>
+            <p class="project-desc">
+              A short description of the problem it solves and what you
+              contributed.
+            </p>
+            <ul class="chips">
+              <li>Python</li>
+              <li>AI</li>
+              <li>Kotlin</li>
+            </ul>
+            <div class="project-links">
+              <a
                 class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
               >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
+              <a
+                class="btn btn-color-1 project-btn"
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener"
+                >Live Demo</a
               >
-                Live Demo
-              </button>
             </div>
           </div>
-        </div>
+        </article>
       </div>
-      <img
-        src="./assets/arrowx.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
+
+      <p class="projects-more">
+        <a href="https://github.com/" target="_blank" rel="noopener"
+          >See more on GitHub &rarr;</a
+        >
+      </p>
+
+      <a href="#contact" class="arrow" aria-label="Go to contact">
+        <img src="./assets/arrowx.png" alt="" class="icon" />
+      </a>
     </section>
+
+    <!-- CONTACT -->
     <section id="contact">
       <p class="section__text__p1">Get in Touch</p>
       <h1 class="title">Contact Me</h1>
@@ -349,30 +430,35 @@
             alt="Email icon"
             class="icon contact-icon email-icon"
           />
-          <p><a href="mailto:examplemail@gmail.com">Example@gmail.com</a></p>
+          <p>
+            <a href="mailto:pravanhangsraj95@gmail.com"
+              >pravanhangsraj95@gmail.com</a
+            >
+          </p>
         </div>
         <div class="contact-info-container">
           <img
-            src="./assets/linkedin.png"
+            src="./assets/linkedinx.png"
             alt="LinkedIn icon"
             class="icon contact-icon"
           />
-          <p><a href="https://www.linkedin.com">LinkedIn</a></p>
+          <p>
+            <a
+              href="https://www.linkedin.com/in/pravan-hangsraj"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+          </p>
         </div>
       </div>
     </section>
+
     <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
-      <p>Copyright &#169; 2023 Pravan Hangsraj. All Rights Reserved.</p>
+      <p>
+        Copyright &#169; <span id="year">2026</span> Pravan Hangsraj. All Rights
+        Reserved.
+      </p>
     </footer>
     <script src="script.js"></script>
   </body>
