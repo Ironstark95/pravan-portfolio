@@ -1,4 +1,4 @@
-@media screen and (max-width: 1200px) {
+[mediaqueries.css] @media screen and (max-width: 1200px) {
     #profile {
       height: 83vh;
       margin-bottom: 6rem;
@@ -11,7 +11,7 @@
       height: fit-content;
     }
   }
-  
+
   @media screen and (max-width: 1200px) {
     #desktop-nav {
       display: none;
@@ -46,7 +46,7 @@
       margin-top: 0;
     }
   }
-  
+
   @media screen and (max-width: 600px) {
     #contact,
     footer {
@@ -100,4 +100,9 @@
     .text-container {
       text-align: justify;
     }
-  }
+  } [Script.js] function toggleMenu() {
+    const menu = document.querySelector(".menu-links");
+    const icon = document.querySelector(".hamburger-icon");
+    menu.classList.toggle("open");
+    icon.classList.toggle("open");
+}
